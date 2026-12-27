@@ -1,0 +1,17 @@
+{
+  "name": "assignment2-medinaalish",
+  "version": "1.0.0",
+  "description": "Songs API - Assignment 2",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=22"
+  }
+}
